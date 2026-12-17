@@ -1,0 +1,391 @@
+[
+  {
+    "id": "2026-12-16 09:02 Anjali",
+    "n": 1,
+    "time": "09:02",
+    "sender": "Anjali",
+    "text": "Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Anjali",
+      "date": "2026-12-17",
+      "fulfilment": "pickup",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": "evening"
+    }
+  },
+  {
+    "id": "2026-12-16 09:15 Rohit",
+    "n": 2,
+    "time": "09:15",
+    "sender": "Rohit",
+    "text": "need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri",
+    "extractor": "cache",
+    "extracted": {
+      "address": "HSR",
+      "customer": "Rohit",
+      "date": "2026-12-18",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": true,
+          "product": "red_velvet",
+          "quantity": 0.5
+        },
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 6.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 09:40 Farhan",
+    "n": 3,
+    "time": "09:40",
+    "sender": "Farhan",
+    "text": "Same as last time pls",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Farhan",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "new_order",
+      "items": [],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": true,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 10:05 Kavya",
+    "n": 4,
+    "time": "10:05",
+    "sender": "Kavya",
+    "text": "2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies",
+    "extractor": "cache",
+    "extracted": {
+      "address": "Jayanagar 4th block",
+      "customer": "Kavya",
+      "date": "2026-12-17",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 2.0
+        },
+        {
+          "eggless": false,
+          "product": "brownie",
+          "quantity": 12.0
+        }
+      ],
+      "notes": "son's bday",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 10:30 Sneha",
+    "n": 5,
+    "time": "10:30",
+    "sender": "Sneha",
+    "text": "Do you do gluten free?",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Sneha",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "question",
+      "items": [],
+      "notes": null,
+      "payment_amount": null,
+      "question": "Do you do gluten free?",
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 11:10 Rohit",
+    "n": 6,
+    "time": "11:10",
+    "sender": "Rohit",
+    "text": "sorry make the cupcakes 12 not 6",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Rohit",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "change",
+      "items": [
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 12.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 11:45 Imran",
+    "n": 7,
+    "time": "11:45",
+    "sender": "Imran",
+    "text": "one and a half kg red velvet, tomorrow, pickup",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Imran",
+      "date": "2026-12-17",
+      "fulfilment": "pickup",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "red_velvet",
+          "quantity": 1.5
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 12:20 Divya",
+    "n": 8,
+    "time": "12:20",
+    "sender": "Divya",
+    "text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+    "extractor": "cache",
+    "extracted": {
+      "address": "Koramangala",
+      "customer": "Divya",
+      "date": "2026-12-19",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "cookie_jar",
+          "quantity": 3.0
+        },
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 10.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 13:05 Anjali",
+    "n": 9,
+    "time": "13:05",
+    "sender": "Anjali",
+    "text": "Meera cancel my order please, plans changed",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Anjali",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "cancel",
+      "items": [],
+      "notes": "plans changed",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 14:30 Kiran",
+    "n": 10,
+    "time": "14:30",
+    "sender": "Kiran",
+    "text": "1 kg chocolate cake today 7pm deliver possible?",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Kiran",
+      "date": "2026-12-16",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": "deliver possible?",
+      "repeat_previous_order": false,
+      "time": "19:00"
+    }
+  },
+  {
+    "id": "2026-12-16 15:00 Divya",
+    "n": 11,
+    "time": "15:00",
+    "sender": "Divya",
+    "text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala",
+    "extractor": "cache",
+    "extracted": {
+      "address": "Koramangala",
+      "customer": "Divya",
+      "date": "2026-12-19",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "cookie_jar",
+          "quantity": 3.0
+        },
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 10.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 16:10 Kavya",
+    "n": 12,
+    "time": "16:10",
+    "sender": "Kavya",
+    "text": "Paid 1000 advance on GPay",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Kavya",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "payment",
+      "items": [],
+      "notes": "Paid advance on GPay",
+      "payment_amount": 1000,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 17:00 Imran",
+    "n": 13,
+    "time": "17:00",
+    "sender": "Imran",
+    "text": "Can you make it 2 kg instead?",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Imran",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "change",
+      "items": [],
+      "notes": "Change quantity to 2 kg",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 17:20 Neha",
+    "n": 14,
+    "time": "17:20",
+    "sender": "Neha",
+    "text": "1 kg choco truffle tomorrow pls, delivery JP Nagar",
+    "extractor": "cache",
+    "extracted": {
+      "address": "JP Nagar",
+      "customer": "Neha",
+      "date": "2026-12-17",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  },
+  {
+    "id": "2026-12-16 17:45 Rohit",
+    "n": 15,
+    "time": "17:45",
+    "sender": "Rohit",
+    "text": "Paid full amount",
+    "extractor": "cache",
+    "extracted": {
+      "address": null,
+      "customer": "Rohit",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "payment",
+      "items": [],
+      "notes": "Paid full amount",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    }
+  }
+]

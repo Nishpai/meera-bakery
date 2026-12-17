@@ -1,0 +1,11 @@
+customer,items,date,fulfilment,status,note,status_code,ref
+Anjali,1 kg Chocolate truffle cake,2026-12-17 (Thu),pickup,Cancelled,Anjali cancelled the order. Nothing to bake or collect.,cancelled,"msg 1,9"
+Rohit,"0.5 kg Red velvet cake (eggless), 12 x Cupcake",2026-12-18 (Fri),delivery (HSR),Confirmed,Changed from 6 cupcakes to 12 cupcakes. Enough notice. No time given; assumed evening. Paid in full.,confirmed,"msg 2,6,15"
+Farhan,-,-,-,Need details,"Said 'same as last time', but we don't have Farhan's old order. Asked Farhan for details.",needs-clarification,msg 3
+Kavya,"2 kg Chocolate truffle cake, 12 x Brownie",2026-12-17 (Thu),delivery (Jayanagar 4th block),Confirmed,"Short notice - check time with customer. No time given; assumed evening. Rs 1,000 paid in advance. Rs 1,088 to collect.",confirmed,"msg 4,12"
+Imran,2 kg Red velvet cake,2026-12-17 (Thu),pickup,Confirmed,"Changed from 1.5 kg to 2 kg. Short notice - check time with customer. No time given; assumed evening. Rs 1,900 to collect.",confirmed,"msg 7,13"
+Divya,"3 x Cookie jar, 10 x Cupcake",2026-12-19 (Sat),delivery (Koramangala),Confirmed,"Enough notice. No time given; assumed evening. Rs 1,520 to collect.",confirmed,msg 8
+Kiran,1 kg Chocolate truffle cake,2026-12-16 (Wed),delivery,Can't do,"Wanted it today. We need a day's notice, so we said no.",rejected-same-day,msg 10
+Neha,1 kg Chocolate truffle cake,2026-12-17 (Thu),delivery (JP Nagar),Waiting for customer,Thursday is full (4 kg). Asked Neha to choose Friday or cancel.,over-capacity (awaiting customer choice),msg 14
+Sneha,-,-,-,Question,Asked: Do you do gluten free? Reply drafted.,question (no order),msg 5
+Divya,"3 x Cookie jar, 10 x Cupcake",2026-12-19 (Sat),delivery (Koramangala),Duplicate,Same message sent twice. Counted once.,duplicate ignored,msg 11

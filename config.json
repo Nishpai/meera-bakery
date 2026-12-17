@@ -1,0 +1,40 @@
+{
+  "bakery_name": "Meera's Home Bakery",
+  "prices": {
+    "chocolate_truffle_per_kg": 800,
+    "red_velvet_per_kg": 950,
+    "eggless_extra_per_kg": 100,
+    "brownie_each": 60,
+    "cupcake_each": 50,
+    "cupcake_box_size": 6,
+    "cupcake_box_price": 270,
+    "cookie_jar_each": 350
+  },
+  "repeat_customers": [
+    "Anjali",
+    "Farhan",
+    "Kavya"
+  ],
+  "repeat_discount_percent": 10,
+  "delivery_charge": 80,
+  "free_delivery_minimum": 1500,
+  "notice_hours": 24,
+  "daily_cake_limit_kg": 4,
+  "cake_step_kg": 0.5,
+  "default_delivery_time": "evening (assumed 18:00)",
+  "assumed_time_when_missing": "18:00",
+  "named_times": {
+    "morning": "10:00",
+    "afternoon": "14:00",
+    "evening": "18:00",
+    "night": "20:00"
+  },
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_models": [
+    "gemini-3.5-flash-lite",
+    "gemini-2.0-flash-lite",
+    "gemini-2.5-flash-lite",
+    "gemini-3.1-flash-lite"
+  ],
+  "notice_warning_hours": 36
+}

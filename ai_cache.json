@@ -1,0 +1,428 @@
+{
+  "08740148bc17dc62": {
+    "extracted": {
+      "address": "Indiranagar",
+      "customer": "Farhan",
+      "date": "2026-12-19",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": true,
+          "product": "red_velvet",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-17 10:30 Farhan",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-17",
+    "sender": "Farhan",
+    "text": "1 kg red velvet eggless for sat, delivery to Indiranagar"
+  },
+  "154efd136f6f183c": {
+    "extracted": {
+      "address": "HSR",
+      "customer": "Rohit",
+      "date": "2026-12-18",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": true,
+          "product": "red_velvet",
+          "quantity": 0.5
+        },
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 6.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 09:15 Rohit",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Rohit",
+    "text": "need half kg red velvet eggless + 6 cupcakes, deliver to HSR on fri"
+  },
+  "19ae796a02182759": {
+    "extracted": {
+      "address": null,
+      "customer": "Imran",
+      "date": "2026-12-17",
+      "fulfilment": "pickup",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "red_velvet",
+          "quantity": 1.5
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 11:45 Imran",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Imran",
+    "text": "one and a half kg red velvet, tomorrow, pickup"
+  },
+  "1bcd4510d5146118": {
+    "extracted": {
+      "address": null,
+      "customer": "Kiran",
+      "date": "2026-12-16",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": "deliver possible?",
+      "repeat_previous_order": false,
+      "time": "19:00"
+    },
+    "message_id": "2026-12-16 14:30 Kiran",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Kiran",
+    "text": "1 kg chocolate cake today 7pm deliver possible?"
+  },
+  "2a71ee2b0bd3d490": {
+    "extracted": {
+      "address": null,
+      "customer": "Farhan",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "new_order",
+      "items": [],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": true,
+      "time": null
+    },
+    "message_id": "2026-12-16 09:40 Farhan",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Farhan",
+    "text": "Same as last time pls"
+  },
+  "2a9f9f5de233e2e3": {
+    "extracted": {
+      "address": null,
+      "customer": "Imran",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "change",
+      "items": [],
+      "notes": "Change quantity to 2 kg",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 17:00 Imran",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Imran",
+    "text": "Can you make it 2 kg instead?"
+  },
+  "342c97a1572a7ad0": {
+    "extracted": {
+      "address": null,
+      "customer": "Sneha",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "question",
+      "items": [],
+      "notes": null,
+      "payment_amount": null,
+      "question": "Do you do gluten free?",
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 10:30 Sneha",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Sneha",
+    "text": "Do you do gluten free?"
+  },
+  "38463e46db3591ae": {
+    "extracted": {
+      "address": "Jayanagar 4th block",
+      "customer": "Kavya",
+      "date": "2026-12-17",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 2.0
+        },
+        {
+          "eggless": false,
+          "product": "brownie",
+          "quantity": 12.0
+        }
+      ],
+      "notes": "son's bday",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 10:05 Kavya",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Kavya",
+    "text": "2 kg choco truffle for my son's bday tmrw, delivery to Jayanagar 4th block. also 12 brownies"
+  },
+  "4aef20d97040431d": {
+    "extracted": {
+      "address": "Koramangala",
+      "customer": "Divya",
+      "date": "2026-12-19",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "cookie_jar",
+          "quantity": 3.0
+        },
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 10.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 12:20 Divya",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Divya",
+    "text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+  },
+  "5100a34b98425cdf": {
+    "extracted": {
+      "address": null,
+      "customer": "Anjali",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "cancel",
+      "items": [],
+      "notes": "plans changed",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 13:05 Anjali",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Anjali",
+    "text": "Meera cancel my order please, plans changed"
+  },
+  "6510721564954885": {
+    "extracted": {
+      "address": null,
+      "customer": "Kiran",
+      "date": "2026-12-18",
+      "fulfilment": "pickup",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": "evening"
+    },
+    "message_id": "2026-12-17 10:00 Kiran",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-17",
+    "sender": "Kiran",
+    "text": "ok 1 kg chocolate truffle tomorrow evening pickup"
+  },
+  "6d03a0e2441ea036": {
+    "extracted": {
+      "address": null,
+      "customer": "Anjali",
+      "date": "2026-12-17",
+      "fulfilment": "pickup",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": "evening"
+    },
+    "message_id": "2026-12-16 09:02 Anjali",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Anjali",
+    "text": "Hi Meera, 1 kg chocolate truffle for tomorrow evening, pickup. Thanks!"
+  },
+  "8b34e0ad5341db07": {
+    "extracted": {
+      "address": null,
+      "customer": "Rohit",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "payment",
+      "items": [],
+      "notes": "Paid full amount",
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 17:45 Rohit",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Rohit",
+    "text": "Paid full amount"
+  },
+  "97a07af353c73fb2": {
+    "extracted": {
+      "address": null,
+      "customer": "Rohit",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "change",
+      "items": [
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 12.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 11:10 Rohit",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Rohit",
+    "text": "sorry make the cupcakes 12 not 6"
+  },
+  "9aa9b868aaee68f2": {
+    "extracted": {
+      "address": "JP Nagar",
+      "customer": "Neha",
+      "date": "2026-12-17",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "chocolate_truffle",
+          "quantity": 1.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 17:20 Neha",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Neha",
+    "text": "1 kg choco truffle tomorrow pls, delivery JP Nagar"
+  },
+  "cbcad83d4ef93a8e": {
+    "extracted": {
+      "address": null,
+      "customer": "Kavya",
+      "date": null,
+      "fulfilment": "unknown",
+      "intent": "payment",
+      "items": [],
+      "notes": "Paid advance on GPay",
+      "payment_amount": 1000,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 16:10 Kavya",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Kavya",
+    "text": "Paid 1000 advance on GPay"
+  },
+  "ea7476f122b58795": {
+    "extracted": {
+      "address": "Koramangala",
+      "customer": "Divya",
+      "date": "2026-12-19",
+      "fulfilment": "delivery",
+      "intent": "new_order",
+      "items": [
+        {
+          "eggless": false,
+          "product": "cookie_jar",
+          "quantity": 3.0
+        },
+        {
+          "eggless": false,
+          "product": "cupcake",
+          "quantity": 10.0
+        }
+      ],
+      "notes": null,
+      "payment_amount": null,
+      "question": null,
+      "repeat_previous_order": false,
+      "time": null
+    },
+    "message_id": "2026-12-16 15:00 Divya",
+    "model": "gemini-3.5-flash-lite",
+    "received_date": "2026-12-16",
+    "sender": "Divya",
+    "text": "3 cookie jars and 10 cupcakes. Deliver Sat to Koramangala"
+  }
+}

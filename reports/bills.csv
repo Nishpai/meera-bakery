@@ -1,0 +1,5 @@
+customer,subtotal,discount,delivery,total,paid,due
+Rohit,1065.0,0,80,1145.0,1145.0,0.0
+Kavya,2320.0,232.0,0,2088.0,1000.0,1088.0
+Imran,1900.0,0,0,1900.0,0.0,1900.0
+Divya,1520.0,0,0,1520.0,0.0,1520.0
